@@ -1,0 +1,58 @@
+﻿
+> minor@0.0.0 build
+> tsc -b && vite build
+
+[36mvite v8.1.4 [32mbuilding client environment for production...[36m[39m
+[2K
+transforming...Γ£ô 2340 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB Γöé gzip:   0.29 kB
+dist/assets/index-RM8gGIfF.css   15.33 kB Γöé gzip:   4.00 kB
+dist/assets/index-CVlgQgsT.js   554.33 kB Γöé gzip: 165.58 kB
+
+[32mΓ£ô built in 751ms[39m
+node.exe : 
+[33m[plugin builtin:v
+ite-reporter] 
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([33m[plug   
+ in builtin:vite-r    
+eporter] :String)     
+[], RemoteExcept    
+ion
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+(!) Some chunks are 
+larger than 500 kB 
+after minification. 
+Consider:
+- Using dynamic 
+import() to 
+code-split the 
+application
+- Use build.rolldownOp
+tions.output.codeSplit
+ting to improve 
+chunking: https://roll
+down.rs/reference/Outp
+utOptions.codeSplittin
+g
+- Adjust chunk size 
+limit for this 
+warning via build.chun
+kSizeWarningLimit.[39
+m

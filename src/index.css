@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-sidebar: #111827;
+  --color-primary-blue: #2563EB;
+  --color-green-status: #22C55E;
+  --color-yellow-risk: #FBBF24;
+  --color-purple-tilt: #8B5CF6;
+  --color-orange-accel: #F59E0B;
+  --color-dashboard-bg: #F6F8FB;
+  --color-border-gray: #E5E7EB;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-dashboard-bg);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbars or global selections if needed */
+* {
+  box-sizing: border-box;
+}
